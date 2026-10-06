@@ -7,7 +7,7 @@
 <img align="right" height="150" src="https://i.imgflip.com/65efzo.gif" />
 
 ### 🛡️ About Me
-- 🎓 Studying **Cybersecurity** — learning to break things ethically
+- 🎓 Studying **Cybersecurity** (also Comptia Security+ Certified) — learning to break things ethically
 - 🔨 Currently working on some projects 
 - 🌱 Always learning something new
 - ⚡ Fun fact: I love pasta and I love to read books!!
