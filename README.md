@@ -1,64 +1,35 @@
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Syne&weight=700&size=28&pause=1000&color=A78BFA&center=true&vCenter=true&width=500&lines=Hey+there%2C+I'm+Yesha+%F0%9F%91%8B;Cybersecurity+Student;Builder+%7C+Breaker+%7C+Learner" alt="Typing SVG" />
-</div>
+# Hi, I'm Yesha Patel 👋
+
+**Entry-level SOC / Information Security Analyst** · CompTIA Security+ · MS Cybersecurity (Saint Peter's University, 2026)
+
+I like the defensive side of security: reading logs, spotting the pattern that doesn't belong, writing detections that actually fire, and documenting it so the next analyst can act on it. Previous experience in IT administration (user access, endpoint hardening, patching, log monitoring) and secure application development.
+
+📍 Jersey City, NJ · open to relocation and on-site, hybrid, or remote roles · open to shift work
+📫 [yesha.patel0710@gmail.com](mailto:yesha.patel0710@gmail.com) · [LinkedIn](https://www.linkedin.com/in/yesha-patel-99710a328/)
 
 ---
 
-<img align="right" height="150" src="https://i.imgflip.com/65efzo.gif" />
+### 🛡️ Featured security projects
 
-### 🛡️ About Me
-- 🎓 Studying **Cybersecurity** (also Comptia Security+ Certified) — learning to break things ethically
-- 🔨 Currently working on some projects 
-- 🌱 Always learning something new
-- ⚡ Fun fact: I love pasta and I love to read books!!
+| Project | What it shows |
+|---|---|
+| [**Log Parser**](https://github.com/yesshhaa/Log-Parser) | SSH auth and Apache log analysis: detects brute force, credential stuffing, success-after-failure, after-hours and root logins, and path traversal, with color-coded severity, CSV export, and plain-English summaries for non-technical readers |
+| [**Detection Rule Research Lab**](https://github.com/yesshhaa/Cybersecurity-Projects/tree/main/detection-rule-lab) | Detection-as-code: hypothesis → Sigma rule → synthetic Sysmon events → automated true/false-positive tests. Mapped to MITRE ATT&CK T1059.001, T1027.010, T1564.003, T1105 |
+| [**Packet Sniffer**](https://github.com/yesshhaa/Cybersecurity-Projects/tree/main/Packet-Sniffer) | Hand-decoded Ethernet/IPv4/IPv6/TCP/UDP/ICMP headers, BPF filtering, and pcap read/write for Wireshark, with unit tests |
+| [**Async Port Scanner**](https://github.com/yesshhaa/Port-Scanner) | asyncio TCP scanning with banner grabbing, risk classification, and MITRE ATT&CK T1046 context, with JSON/CSV output for SIEM ingestion |
+| [**Cookie & Session Analyzer**](https://github.com/yesshhaa/Cybersecurity-Projects/tree/main/cookie-session-analyzer) | Audits session cookies and JWTs against OWASP and CWE guidance, grades A–F, and generates hardened headers |
+| [**CTF write-ups**](https://github.com/yesshhaa/CTF-) · [**OverTheWire**](https://github.com/yesshhaa/Over-the-Wire) | Documented picoCTF and OverTheWire Bandit solutions |
 
-<br clear="both"/>
+More tools are in [Cybersecurity-Projects](https://github.com/yesshhaa/Cybersecurity-Projects).
 
 ---
 
-### 🧰 Tech Stack
+### 🧰 Skills
 
-**Languages**
+**Security operations:** log analysis · alert triage · detection engineering (Sigma, Sysmon) · incident response
+**Tools:** Splunk · Wireshark · Nmap · Snort · Nessus / OpenVAS · Burp Suite · OWASP ZAP
+**Frameworks:** NIST CSF · NIST 800-61 · ISO 27001 · OWASP Top 10 · MITRE ATT&CK
+**Systems:** Windows · Linux · Active Directory · Microsoft 365 · endpoint hardening · patch management
+**Languages:** Python · Bash · SQL · C# · JavaScript
 
-<div align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-</div>
-
-<br/>
-
-**Frameworks & Libraries**
-
-<div align="left">
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular" />
-  <img src="https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET Core" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-</div>
-
-<br/>
-
-**Offensive Security**
-
-<div align="left">
-  <img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux" />
-  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white" alt="Metasploit" />
-  <img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite" />
-  <img src="https://img.shields.io/badge/Nmap-004170?style=for-the-badge&logo=nmap&logoColor=white" alt="Nmap" />
-  <img src="https://img.shields.io/badge/Netcat-000000?style=for-the-badge&logo=gnu-bash&logoColor=white" alt="Netcat" />
-  <img src="https://img.shields.io/badge/John%20the%20Ripper-CC0000?style=for-the-badge&logo=gnu&logoColor=white" alt="John the Ripper" />
-</div>
-
-<br/>
-
-**Defensive & Analysis**
-
-<div align="left">
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark" />
-  <img src="https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white" alt="Splunk" />
-  <img src="https://img.shields.io/badge/Snort-DC143C?style=for-the-badge&logo=snort&logoColor=white" alt="Snort" />
-</div>
+**Certifications:** CompTIA Security+ ✅ · AWS Certified Cloud Practitioner (in progress)
